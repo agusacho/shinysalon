@@ -1,19 +1,20 @@
 :root{
-  --cream:#FAF6F0;
-  --cream-2:#F1EAE0;
-  --ink:#241F26;
-  --ink-soft:#5B5460;
-  --gold:#B9975B;
-  --gold-soft:#E8D9BC;
-  --rose:#C87F82;
+  --cream:#FAF5F1;
+  --cream-2:#F3E8E2;
+  --ink:#241A1D;
+  --ink-soft:#6B5A57;
+  --gold:#C9A15C;
+  --gold-soft:#EAD9B8;
+  --rose:#B15E5B;
+  --rose-deep:#8C4442;
   --navy:#4A5A6B;
-  --brown:#8C6A4E;
+  --brown:#9C6B4E;
   --teal:#4F7E77;
   --sage:#6B8F71;
   --rust:#B3543E;
-  --line:#E4DBCB;
+  --line:#E8D9CF;
   --card:#FFFFFF;
-  --shadow: 0 6px 20px rgba(36,31,38,0.08);
+  --shadow: 0 6px 20px rgba(36,26,29,0.09);
   --radius: 16px;
 }
 
@@ -58,7 +59,7 @@ img{ max-width:100%; display:block; }
 }
 .btn:hover{ transform:translateY(-1px); }
 .btn-primary{ background:var(--ink); color:#fff; }
-.btn-gold{ background:linear-gradient(135deg,var(--gold),var(--brown)); color:#fff; box-shadow:0 8px 20px rgba(140,106,78,0.35); }
+.btn-gold{ background:linear-gradient(135deg,var(--gold),var(--rose)); color:#fff; box-shadow:0 8px 20px rgba(177,94,91,0.35); }
 .btn-wa{ background:#25D366; color:#fff; }
 .btn-outline{ background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
 .btn-secondary{ background:var(--cream-2); color:var(--ink); }
@@ -77,11 +78,12 @@ img{ max-width:100%; display:block; }
 }
 .logo{ display:flex; align-items:center; gap:10px; text-decoration:none; }
 .logo .glyph{
-  width:36px; height:36px; border-radius:50%;
-  background:linear-gradient(135deg,var(--gold),var(--brown));
+  width:38px; height:38px; border-radius:50%;
+  background:radial-gradient(circle at 30% 20%, #FDF3EA, var(--cream-2) 70%);
   display:flex; align-items:center; justify-content:center;
-  color:#fff; font-size:16px; flex-shrink:0;
+  flex-shrink:0; overflow:hidden; box-shadow:0 2px 8px rgba(140,68,66,0.2);
 }
+.logo .glyph img{ width:100%; height:100%; object-fit:cover; }
 .logo .name{ font-size:19px; }
 .nav-links{ display:flex; gap:22px; font-size:14px; font-weight:600; }
 .nav-links a{ text-decoration:none; color:var(--ink-soft); }
@@ -115,7 +117,7 @@ img{ max-width:100%; display:block; }
 }
 .hero-visual::before{
   content:""; position:absolute; top:-50px; right:-50px; width:180px; height:180px;
-  border-radius:50%; background:radial-gradient(circle,rgba(185,151,91,0.35),transparent 70%);
+  border-radius:50%; background:radial-gradient(circle,rgba(201,161,92,0.4),transparent 70%);
 }
 .hero-visual .tag{ font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold-soft); margin-bottom:8px; position:relative;}
 .hero-visual .big{ font-family:Georgia,serif; font-style:italic; font-size:30px; position:relative; }
