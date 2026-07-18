@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiny Salon — Salon Rambut Citeureup/Cibinong</title>
+<meta name="description" content="Shiny Salon — potong, cat, keratin & perawatan rambut. Booking lewat website atau WhatsApp.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="logo" href="#top">
+      <div class="glyph">✂️</div>
+      <div class="name serif">Shiny Salon</div>
+    </a>
+    <nav class="nav-links">
+      <a href="#layanan">Layanan</a>
+      <a href="#booking">Booking</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/6285811467467" target="_blank" rel="noopener">💬 WA</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Salon Rambut · Citeureup / Cibinong</div>
+      <h1>Rambut rapi, <span class="serif">hasil mengkilap</span>, harga bersahabat.</h1>
+      <p class="lead">Potong, styling, keratin, sampai colouring — dikerjakan langsung, booking gampang lewat website atau WhatsApp.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-gold">Booking Sekarang</a>
+        <a href="https://wa.me/6285811467467" target="_blank" rel="noopener" class="btn btn-outline">Chat WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="tag">Jam Operasional</div>
+      <div class="big">09.00 – 19.00</div>
+      <div style="margin-top:10px;font-size:13px;color:#C9C1CE;position:relative;">Senin – Sabtu · Booking lebih cepat, tidak perlu antre lama</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="layanan">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="serif">Daftar Layanan</h2>
+      <p>Harga transparan, tanpa biaya tersembunyi.</p>
+    </div>
+    <div class="price-tabs" id="priceTabs">
+      <div class="price-tab active" data-cat="hair">✂️ Hair</div>
+      <div class="price-tab" data-cat="keratin">✨ Keratin</div>
+      <div class="price-tab" data-cat="colouring">🎨 Colouring</div>
+    </div>
+    <div class="price-grid" id="priceGrid">
+      <div class="price-card"><span class="pname">Memuat daftar harga…</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="booking" style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="serif">Booking Jadwal</h2>
+      <p>Isi form di bawah, atau langsung chat WhatsApp kalau ingin lebih cepat.</p>
+    </div>
+    <div class="booking-wrap">
+      <div class="booking-info">
+        <h3 class="serif">Kenapa booking lebih dulu?</h3>
+        <p>Booking membantu kami menyiapkan waktu terbaik untukmu, terutama untuk layanan keratin & colouring yang butuh waktu lebih lama.</p>
+        <p>Setelah booking terkirim, kami akan konfirmasi jadwal via WhatsApp.</p>
+        <div class="wa-box">
+          <strong>Lebih suka chat langsung?</strong><br>
+          WA: <a href="https://wa.me/6285811467467" target="_blank" rel="noopener">0858-1146-7467</a>
+        </div>
+      </div>
+      <form id="bookingForm">
+        <div class="field">
+          <label>Nama</label>
+          <input type="text" id="fName" required placeholder="Nama lengkap">
+        </div>
+        <div class="field">
+          <label>No. WhatsApp</label>
+          <input type="tel" id="fPhone" required placeholder="08xx-xxxx-xxxx">
+        </div>
+        <div class="field">
+          <label>Pilih Layanan</label>
+          <select id="fService" required>
+            <option value="">Memuat layanan…</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>Tanggal</label>
+            <input type="date" id="fDate" required>
+          </div>
+          <div class="field">
+            <label>Jam</label>
+            <input type="time" id="fTime" required>
+          </div>
+        </div>
+        <div class="field">
+          <label>Catatan (opsional)</label>
+          <textarea id="fNotes" placeholder="mis. warna yang diinginkan, panjang rambut, dll"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Kirim Booking</button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="lokasi">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="serif">Lokasi</h2>
+      <p>Ruko area Citeureup / Cibinong, Kabupaten Bogor.</p>
+    </div>
+    <div style="border-radius:20px;overflow:hidden;box-shadow:var(--shadow);">
+      <iframe
+        src="https://www.google.com/maps?q=-6.479877201779568,106.8825031875256&z=16&output=embed"
+        width="100%" height="320" style="border:0;" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="fname">Shiny Salon</div>
+    <div class="fmeta">WA 0858-1146-7467 · Citeureup/Cibinong, Kab. Bogor</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/6285811467467" target="_blank" rel="noopener" title="Chat WhatsApp">💬</a>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/public.js"></script>
+</body>
+</html>
